@@ -1,0 +1,87 @@
+schemaVersion: loj-rebuild/v1alpha1
+record:
+  id: 20180620-law-57
+legacy:
+  repository: https://github.com/law-of-japan/20180620-law-57
+  frozenAt: 307642ad0d72fbcefb9f3c26efd6cae3882fcfa2
+sourceChecks:
+- source: src-kanpo-20180620
+  glyphPreservation: preserved
+  evidence:
+  - source: src-kanpo-20180620
+    locator: 5頁
+  note: 内閣府の官報サイトの頁PDF（5頁）を閲覧。本法の全文がある。文字のコピーが許可されたPDFで、本文はAdobe-Japan1のCID。AdobeのCMap（UniJIS-UTF16-H）でCIDを文字に直して照合した。縦組み用の字形（CID 7923「っ」、7891「ー」）は対応する字と読んだ。項番号はCID 781〜788（全角の数字）。フォントは埋め込まれていない。
+mappings:
+- commit: 38f9e7c5a371b3a35e174d1a45c347942dc0fb8d
+  revisions: []
+  verification:
+    state: confirmed
+    reason: リポジトリ作成時のcommitで、README.mdだけを含み本文を含まない
+- commit: 307642ad0d72fbcefb9f3c26efd6cae3882fcfa2
+  revisions:
+  - 8t6knmv5
+  verification:
+    state: unverified
+    reason: 旧masterの先端（凍結点）。制定時の本文を記入したcommit。原典と旧本文の全文・全字体の完全照合は未了
+pending: []
+differences:
+- revision: 8t6knmv5
+  class: structure
+  node: 20180620-law-57/main
+  note: 旧本文は本則の前に題名「国民の祝日に関する法律の一部を改正する法律」の見出しを置いている。題名は版パッケージのlaw.yamlに書き、本文に見出しとして置かない
+  legacy:
+    commit: 307642ad0d72fbcefb9f3c26efd6cae3882fcfa2
+    path: article.md
+  evidence:
+  - source: src-kanpo-20180620
+    locator: 5頁 題名
+  verification:
+    state: confirmed
+- revision: 8t6knmv5
+  class: structure
+  node: 20180620-law-57/main/paragraph/1
+  note: 旧本文は被改正法の名称に祝日法のリポジトリへのリンクを付けている。原典にないリンクは版に入れない
+  legacy:
+    commit: 307642ad0d72fbcefb9f3c26efd6cae3882fcfa2
+    path: article.md
+  evidence:
+  - source: src-kanpo-20180620
+    locator: 5頁
+  verification:
+    state: confirmed
+- revision: 8t6knmv5
+  class: structure
+  node: 20180620-law-57/main/paragraph/1/amendment/1
+  note: 旧本文は改正の指示の「第二条」に、祝日法の旧リポジトリの特定のcommitの本文へのリンクを付けている。原典にないリンクは版に入れない
+  legacy:
+    commit: 307642ad0d72fbcefb9f3c26efd6cae3882fcfa2
+    path: article.md
+  evidence:
+  - source: src-kanpo-20180620
+    locator: 5頁
+  verification:
+    state: confirmed
+- revision: 8t6knmv5
+  class: structure
+  node: 20180620-law-57/main/paragraph/1/amendment/1
+  note: 旧本文は改める・加える表の行を、改正内容として区別せず、名称・日付・趣旨を全角空白で区切った箇条書きの一行で書いている
+  legacy:
+    commit: 307642ad0d72fbcefb9f3c26efd6cae3882fcfa2
+    path: article.md
+  evidence:
+  - source: src-kanpo-20180620
+    locator: 5頁
+  verification:
+    state: confirmed
+- revision: 8t6knmv5
+  class: structure
+  node: 20180620-law-57/supplement/original
+  note: 旧本文は附則の前に題名の見出しを置き、附則の見出しを「附　則（平成三〇年六月二〇日法律第五十七号）」として法令番号を加えている。各項を番号付きの箇条書きにして項の見出しを項番号の後に続け、改正の指示をMarkdownの字下げのコードブロックで書いている。原典の見出しは「附　則」だけで、項の見出しは項の前の行にある
+  legacy:
+    commit: 307642ad0d72fbcefb9f3c26efd6cae3882fcfa2
+    path: supplementary_provision.md
+  evidence:
+  - source: src-kanpo-20180620
+    locator: 5頁 附則
+  verification:
+    state: confirmed
