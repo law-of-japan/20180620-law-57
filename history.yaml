@@ -1,0 +1,41 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: 20180620-law-57
+  label: 平成三十年法律第五十七号
+sources:
+- id: src-kanpo-20180620
+  kind: promulgation
+  title: 官報 号外第132号 平成30年6月20日 5頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20180620/20180620g00132/pdf/20180620g001320005.pdf
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-20180620-g132-5.pdf SHA-256 da90fbedae7add8bdc99cbcc4557af42b76afdc13b57eee379e4df0702016441
+relations: []
+revisions:
+- id: 8t6knmv5
+  label: 制定
+  origin: enactment
+  effective:
+    state: date
+    value: '2020-01-01'
+    raw: 平成三十二年一月一日
+    precision: day
+    evidence:
+    - source: src-kanpo-20180620
+      locator: 5頁 附則第一項
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-20180620
+      locator: 5頁 法律第五十七号（題名から附則まで）
+    glyphCheck: unverified
+    glyphNotes: versions/8t6knmv5/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報情報検索サービスで本法の正誤を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）。検索の画面・記録を資料として保存していないので、surveyedとしない。
+  status: active
+coverage:
+  state: unconfirmed
