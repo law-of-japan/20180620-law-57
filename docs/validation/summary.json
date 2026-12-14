@@ -1,0 +1,158 @@
+{
+  "revisions": [
+    "8t6knmv5"
+  ],
+  "checks": [
+    {
+      "name": "8t6knmv5-L0",
+      "exitCode": 0,
+      "args": [
+        "8t6knmv5",
+        "--level",
+        "L0"
+      ],
+      "results": [
+        {
+          "check": "L0",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "8t6knmv5-L1",
+      "exitCode": 0,
+      "args": [
+        "8t6knmv5",
+        "--level",
+        "L1"
+      ],
+      "results": [
+        {
+          "check": "L1",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "history-L3",
+      "exitCode": 0,
+      "args": [
+        "20180620-law-57",
+        "--level",
+        "L3"
+      ],
+      "results": [
+        {
+          "category": "historyStructure",
+          "check": "L3",
+          "result": "pass"
+        },
+        {
+          "category": "evidence",
+          "check": "L3",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "rebuild",
+      "exitCode": 0,
+      "args": [
+        "20180620-law-57",
+        "--check",
+        "rebuild"
+      ],
+      "results": [
+        {
+          "check": "rebuild",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "registry",
+      "exitCode": 0,
+      "args": [
+        "loj-registry",
+        "--check",
+        "registry",
+        "--registration-space",
+        "law-of-japan"
+      ],
+      "results": [
+        {
+          "check": "registry",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "relations-L4",
+      "exitCode": 0,
+      "args": [
+        "--registry",
+        "loj-registry",
+        "--repository",
+        "20180620-law-57",
+        "--repository",
+        "19480720-law-178",
+        "--level",
+        "L4",
+        "--registration-space",
+        "law-of-japan"
+      ],
+      "results": [
+        {
+          "category": "relationResolution",
+          "check": "L4",
+          "result": "pass"
+        },
+        {
+          "category": "relationConsistency",
+          "check": "L4",
+          "result": "pass"
+        },
+        {
+          "category": "timeConsistency",
+          "check": "L4",
+          "result": "pass"
+        },
+        {
+          "category": "displayConsistency",
+          "check": "L4",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "name": "change",
+      "exitCode": 0,
+      "args": [
+        "repo.bundle",
+        "--base",
+        "38f9e7c5a371b3a35e174d1a45c347942dc0fb8d",
+        "--head",
+        "27a00217d0de96c9bbbb65f81eb8c62cb87045db",
+        "--legacy-boundary",
+        "38f9e7c5a371b3a35e174d1a45c347942dc0fb8d"
+      ],
+      "results": [
+        {
+          "check": "change",
+          "result": "pass"
+        }
+      ]
+    }
+  ],
+  "sourceHashesMatch": true,
+  "versionTextsIdentical": true,
+  "legacyWordingMatches": true,
+  "legacyRefsUnchanged": true,
+  "heads": {
+    "law": "27a00217d0de96c9bbbb65f81eb8c62cb87045db",
+    "loj-registry": "09e1e5a4e3ca7105ceb26ead6d640695ebcfcda8",
+    "19480720-law-178": "0f130f613c83e8a16b8c3663bf1baf248d14acae",
+    "loj-validator": "7eed3a8af04bd32749a8125eb3fb4a1d7734f924"
+  },
+  "binarySha256": "e846581cf9c98c3a49674ba768e5ec30e6604666fd77fd08678b69449bdec8f8"
+}

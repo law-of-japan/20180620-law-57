@@ -1,0 +1,13 @@
+{
+  "diagnostics": [],
+  "results": [
+    {
+      "check": "change",
+      "result": "pass"
+    }
+  ],
+  "target": {
+    "commit": "27a00217d0de96c9bbbb65f81eb8c62cb87045db",
+    "repository": "<bundle>"
+  }
+}
